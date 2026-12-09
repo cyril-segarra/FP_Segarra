@@ -23,15 +23,36 @@
   <main id="main">
     <h1>Contact</h1>
     <p>If you want to reach me about my CCCS101 portfolio, use the form below. I will read your message and reply as soon as I can.</p>
-    <form action="#" method="post">
-      <label for="name">Name:</label><br>
-      <input type="text" id="name" name="name" required><br><br>
-      <label for="email">Email:</label><br>
-      <input type="email" id="email" name="email" required><br><br>
-      <label for="message">Message:</label><br>
-      <textarea id="message" name="message" rows="5" required></textarea><br><br>
-      <button type="submit">Send Message</button>
-    </form>
+
+    <section>
+      <h2>My Contact Details</h2>
+      <ul>
+        <li><strong>Name:</strong> Cyril T. Segarra</li>
+        <li><strong>Course:</strong> BSCS 1-B</li>
+        <li><strong>School:</strong> Bicol State College of Applied Sciences and Technology</li>
+        <li><strong>Location:</strong> Divina Pastora, Bato, Camarines Sur</li>
+        <li><strong>GitHub:</strong> <a href="https://github.com/cyril-segarra" target="_blank">github.com/cyril-segarra</a></li>
+        <li><strong>Email:</strong> <a href="mailto:cysegarra@my.cspc.edu.ph">cysegarra@my.cspc.edu.ph</a></li>
+        <li><strong>Phone:</strong> <a href="tel:+639484908301">0948 490 8301</a></li>
+      </ul>
+    </section>
+
+    <section>
+      <h2>Send Me a Message</h2>
+      <p><em>This form is a front-end demo for CCCS101. It shows accessible form design with labels and required fields.</em></p>
+      <form action="#" method="post">
+        <label for="name">Name:</label><br>
+        <input type="text" id="name" name="name" autocomplete="name" required><br><br>
+
+        <label for="email">Email:</label><br>
+        <input type="email" id="email" name="email" autocomplete="email" required><br><br>
+
+        <label for="message">Message:</label><br>
+        <textarea id="message" name="message" rows="5" required></textarea><br><br>
+
+        <button type="submit">Send Message</button>
+      </form>
+    </section>
   </main>
   <footer><p>© 2026 Cyril T. Segarra | BSCS 1-B</p></footer>
 </body>
