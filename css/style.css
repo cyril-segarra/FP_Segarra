@@ -1,0 +1,137 @@
+* { box-sizing: border-box; }
+
+body {
+  margin: 0;
+  font-family: Georgia, "Times New Roman", serif;
+  line-height: 1.7;
+  color: #3d2c1e;
+  background: #e8dcc3;
+  background-image: radial-gradient(#d9c7a7 1px, transparent 1px);
+  background-size: 22px 22px;
+}
+
+a { color: #7a4a1f; }
+a:hover { color: #4a2c10; }
+
+header {
+  background: #4a3421;
+  padding: 18px;
+  border-bottom: 5px double #d9c7a7;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.25);
+}
+
+header nav ul {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  justify-content: center;
+}
+
+header nav a {
+  color: #f5eedd;
+  text-decoration: none;
+  font-weight: bold;
+  font-family: Georgia, serif;
+  letter-spacing: 1px;
+  padding: 8px 14px;
+  border: 1px solid #d9c7a7;
+  border-radius: 20px;
+  background: #6b4a2e;
+}
+
+header nav a:hover {
+  background: #f5eedd;
+  color: #4a3421;
+}
+
+header nav a[aria-current="page"] {
+  background: #f5eedd;
+  color: #4a3421;
+  text-decoration: underline;
+}
+
+main {
+  max-width: 900px;
+  margin: 24px auto;
+  padding: 28px;
+  background: #fdf6e3;
+  border: 2px solid #b99b6b;
+  outline: 1px solid #b99b6b;
+  outline-offset: 6px;
+  box-shadow: 0 0 0 4px #fdf6e3, 0 10px 25px rgba(0,0,0,0.15);
+}
+
+h1 {
+  color: #4a3421;
+  font-size: 38px;
+  border-bottom: 2px solid #b99b6b;
+  padding-bottom: 10px;
+  text-align: center;
+}
+
+h2 {
+  color: #6b4a2e;
+  margin-top: 32px;
+  font-style: italic;
+  border-left: 5px solid #b99b6b;
+  padding-left: 12px;
+}
+
+h3 { color: #6b4a2e; }
+
+img {
+  max-width: 100%;
+  height: auto;
+  display: block;
+  margin: 14px auto;
+  border: 3px solid #fff;
+  outline: 1px solid #b99b6b;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.2);
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+  margin: 16px 0;
+  background: #fffaf0;
+}
+
+th, td {
+  border: 1px solid #b99b6b;
+  padding: 10px;
+  text-align: left;
+}
+
+th { background: #e8dcc3; color: #4a3421; }
+
+input, textarea, button {
+  font-size: 16px;
+  padding: 12px;
+  width: 100%;
+  max-width: 500px;
+  font-family: Georgia, serif;
+  background: #fffaf0;
+  border: 1px solid #b99b6b;
+  border-radius: 4px;
+}
+
+button {
+  background: #6b4a2e;
+  color: #fdf6e3;
+  border: none;
+  cursor: pointer;
+  font-weight: bold;
+  letter-spacing: 1px;
+}
+
+button:hover { background: #4a3421; }
+
+footer {
+  text-align: center;
+  padding: 20px;
+  color: #6b4a2e;
+  font-style: italic;
+}
