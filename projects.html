@@ -21,40 +21,38 @@
     </nav>
   </header>
   <main id="main">
-    <h1>Projects - Artifact Gallery</h1>
-    <p>These are my curated artifacts from CCCS101. Each one has evidence, context, and what I learned.</p>
+    <h1>Projects</h1>
+    <p>These are my 7 artifacts for CCCS101 - Introduction to Computing.</p>
 
-    <section id="computational-thinking">
+    <section>
       <h2>Computational Thinking</h2>
       <article>
-        <h3>1. Midterm Project Compilation — Full PDF</h3>
-        <p><strong>Label:</strong> Midterm Project | Computational Thinking | Skills: decomposition, pattern, abstraction, trace table</p>
-        <p>This is my complete Midterm Project Compilation for CCCS101. It contains Problem Set 1 (Water Tariff Billing), Problem Set 3 (Bicol River Flood Alert), and the trace table for graduation honors.</p>
-        <p><a href="midterm-project-compilation.pdf" target="_blank">View / Download Full Midterm Project (PDF)</a></p>
-        <p><strong>What I did:</strong> I broke each problem into decomposition, pattern, and abstraction, then built pseudocode, flowchart, and trace table to test it.</p>
-        <p><strong>What I learned:</strong> I learned to test my logic with trace tables before I say my algorithm is correct.</p>
+        <h3>1. Water Tariff Billing - Pseudocode</h3>
+        <p><strong>Label:</strong> Laboratory Exercise 1 | Pseudocode | Skills: sequence, input, process, output</p>
+        <pre><code>START
+INPUT hours, rate
+gross = hours * rate
+OUTPUT gross
+END</code></pre>
+        <p><strong>What I did:</strong> I broke the problem into sequence, input, process, and output.</p>
+        <p><strong>What I learned:</strong> I learned that pseudocode shows clear steps before coding.</p>
       </article>
 
       <article>
-        <h3>2. Payroll Computation Pseudocode</h3>
-        <p><strong>Label:</strong> Laboratory Exercise 1 | Pseudocode | Skills: sequence, input and output</p>
-        <figure>
-          <pre><code>START
-  INPUT hours, rate
-  gross = hours * rate
-  OUTPUT gross
-END</code></pre>
-          <figcaption>Pseudocode for payroll computation.</figcaption>
-        </figure>
-        <p><strong>What I did:</strong> I wrote the step-by-step pseudocode for computing gross pay.</p>
-        <p><strong>What I learned:</strong> I learned to break a problem into sequence, input, process, and output.</p>
+        <h3>2. Bicol River Flood Alert - Trace Table</h3>
+        <p><strong>Label:</strong> Laboratory Exercise 2 | Trace Table | Skills: decomposition, pattern</p>
+        <pre><code>water_level = 3.5
+IF water_level &gt;= 4.0 THEN alert = "EVACUATE"
+ELSE alert = "SAFE"</code></pre>
+        <p><strong>What I did:</strong> I traced the water level values to check if the alert works.</p>
+        <p><strong>What I learned:</strong> I learned how to test logic using a trace table.</p>
       </article>
 
       <article>
         <h3>3. Payroll Computation Flowchart</h3>
         <p><strong>Label:</strong> Laboratory Exercise 1 | Flowchart | Skills: sequence, decision</p>
         <figure>
-          <img src="payroll-flowchart.png" alt="Flowchart that starts, inputs hours and rate, computes gross pay as hours times rate, then outputs gross pay">
+          <img src="assets/images/documents/payroll-flowchart.png" alt="Flowchart that starts, inputs hours and rate, computes gross pay as hours times rate, then outputs gross pay">
           <figcaption>Payroll flowchart drawn with ISO symbols.</figcaption>
         </figure>
         <p><strong>What I did:</strong> I drew the flowchart using start, input, process, output, and end symbols.</p>
@@ -62,35 +60,33 @@ END</code></pre>
       </article>
     </section>
 
-    <section id="systems-cli">
-      <h2>Systems and CLI</h2>
+    <section>
+      <h2>Computer Systems and Data Representation</h2>
       <article>
-        <h3>4. Number System Conversion</h3>
-        <p><strong>Label:</strong> Laboratory Exercise 2 | Number Systems | Skills: binary, decimal, hexadecimal</p>
-        <p><strong>Evidence:</strong> 13 (decimal) = 1101 (binary) = D (hexadecimal)</p>
-        <p><strong>What I did:</strong> I converted 13 from decimal to binary by repeated division by 2, then grouped the bits to get hex.</p>
-        <p><strong>What I learned:</strong> I learned how computers represent numbers in binary and why hex is used as shorthand.</p>
+        <h3>4. Binary and Hex Conversion</h3>
+        <p><strong>Label:</strong> Laboratory Exercise 3 | Data Representation | Skills: binary, hex</p>
+        <pre><code>Decimal 13 = Binary 1101 = Hex D
+Decimal 255 = Binary 11111111 = Hex FF</code></pre>
+        <p><strong>What I did:</strong> I converted decimal to binary and hex.</p>
+        <p><strong>What I learned:</strong> I learned that hex is a shorter way to write binary.</p>
       </article>
 
       <article>
-        <h3>5. Command-Line Work</h3>
-        <p><strong>Label:</strong> Laboratory Exercise 3 | CLI | Skills: navigation, file commands</p>
-        <pre><code>cd cccs101-portfolio
-dir
-mkdir assets/images
-echo Hello &gt; hello.txt</code></pre>
-        <p><strong>What I did:</strong> I used the terminal to navigate folders, create folders, and create a file.</p>
-        <p><strong>What I learned:</strong> I learned that the CLI can do the same work as the file explorer, but faster and with clear commands.</p>
+        <h3>5. Midterm Project - Water Tariff and Flood Alert</h3>
+        <p><strong>Label:</strong> Midterm Project | Systems | Skills: decomposition, abstraction</p>
+        <p><strong>What I did:</strong> I made a project for Water Tariff Billing and Bicol River Flood Alert using decomposition, pattern, abstraction, pseudocode, flowchart, and trace table.</p>
+        <p><strong>What I learned:</strong> I learned how to combine all the steps into one complete project.</p>
+        <p><a href="assets/images/documents/midterm-project-cccs101.pdf" target="_blank">View Midterm Project PDF</a></p>
       </article>
     </section>
 
-    <section id="networking-security">
+    <section>
       <h2>Networking and Security</h2>
       <article>
         <h3>6. Network Path Diagram</h3>
         <p><strong>Label:</strong> Laboratory Exercise 4 | Networking | Skills: client-server, DNS, HTTP</p>
         <figure>
-          <img src="network-diagram.png" alt="Diagram showing user, browser, DNS, and web server connected in a network path">
+          <img src="assets/images/documents/network-diagram.png" alt="Diagram showing user, browser, DNS, and web server connected in a network path">
           <figcaption>Network path from browser to web server.</figcaption>
         </figure>
         <p><strong>What I did:</strong> I traced the path: Browser -&gt; DNS -&gt; Web Server -&gt; Browser.</p>
@@ -98,16 +94,14 @@ echo Hello &gt; hello.txt</code></pre>
       </article>
 
       <article>
-        <h3>7. Safe Computing Checklist</h3>
-        <p><strong>Label:</strong> Laboratory Exercise 5 | Safety | Skills: passwords, updates, backups</p>
-        <ul>
-          <li>Use a strong password and turn on MFA</li>
-          <li>Update software and antivirus regularly</li>
-          <li>Do not click unknown links</li>
-          <li>Back up important files</li>
-        </ul>
-        <p><strong>What I did:</strong> I made a checklist for safe computing based on our lesson.</p>
-        <p><strong>What I learned:</strong> I learned that security is not just software, it is also habits.</p>
+        <h3>7. Strong Password and Backup Checklist</h3>
+        <p><strong>Label:</strong> Laboratory Exercise 5 | Security | Skills: privacy, security</p>
+        <pre><code>1. Use long password with letters + numbers
+2. Turn on multi-factor authentication
+3. Update software
+4. Back up files</code></pre>
+        <p><strong>What I did:</strong> I made a checklist for strong passwords and backups.</p>
+        <p><strong>What I learned:</strong> I learned how to protect my accounts and files under the Data Privacy Act of 2012.</p>
       </article>
     </section>
   </main>
