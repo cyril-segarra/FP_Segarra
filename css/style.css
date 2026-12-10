@@ -13,17 +13,17 @@
   --text-light: #f5eedd;
   --border: #b99b6b;
   --shadow: rgba(0, 0, 0, 0.25);
-  --shadow-soft: rgba(0, 0, 0, 0.15);
-  --font-body: Georgia, "Times New Roman", serif;
-  --max-width: 900px;
+  --shadow-light: rgba(0, 0, 0, 0.15);
+  --shadow-img: rgba(0, 0, 0, 0.2);
 }
 
-/* ============ BASE ============ */
-* { box-sizing: border-box; }
+* {
+  box-sizing: border-box;
+}
 
 body {
   margin: 0;
-  font-family: var(--font-body);
+  font-family: Georgia, "Times New Roman", serif;
   line-height: 1.7;
   color: var(--text);
   background: var(--bg);
@@ -31,14 +31,34 @@ body {
   background-size: 22px 22px;
 }
 
-a { color: var(--primary); }
-a:hover { color: var(--primary-hover); }
-a:focus-visible, button:focus-visible, input:focus-visible, textarea:focus-visible {
+a {
+  color: var(--primary);
+}
+
+a:hover {
+  color: var(--primary-hover);
+}
+
+a:focus {
   outline: 3px solid var(--primary);
   outline-offset: 2px;
 }
 
-/* ============ HEADER / NAV ============ */
+.skip-link {
+  position: absolute;
+  left: -9999px;
+  top: 0;
+  background: var(--primary-dark);
+  color: var(--text-light);
+  padding: 10px 16px;
+  z-index: 100;
+}
+
+.skip-link:focus {
+  left: 10px;
+  top: 10px;
+}
+
 header {
   background: var(--primary-dark);
   padding: 18px;
@@ -60,7 +80,7 @@ header nav a {
   color: var(--text-light);
   text-decoration: none;
   font-weight: bold;
-  font-family: var(--font-body);
+  font-family: Georgia, serif;
   letter-spacing: 1px;
   padding: 8px 14px;
   border: 1px solid var(--accent-light);
@@ -79,22 +99,21 @@ header nav a[aria-current="page"] {
   text-decoration: underline;
 }
 
-/* ============ MAIN ============ */
 main {
-  max-width: var(--max-width);
+  max-width: 900px;
   margin: 24px auto;
   padding: 28px;
   background: var(--surface);
-  border: 2px solid var(--border);
-  outline: 1px solid var(--border);
+  border: 2px solid var(--accent);
+  outline: 1px solid var(--accent);
   outline-offset: 6px;
-  box-shadow: 0 0 0 4px var(--surface), 0 10px 25px var(--shadow-soft);
+  box-shadow: 0 0 0 4px var(--surface), 0 10px 25px var(--shadow-light);
 }
 
 h1 {
   color: var(--primary-dark);
   font-size: 38px;
-  border-bottom: 2px solid var(--border);
+  border-bottom: 2px solid var(--accent);
   padding-bottom: 10px;
   text-align: center;
 }
@@ -103,11 +122,13 @@ h2 {
   color: var(--primary-mid);
   margin-top: 32px;
   font-style: italic;
-  border-left: 5px solid var(--border);
+  border-left: 5px solid var(--accent);
   padding-left: 12px;
 }
 
-h3 { color: var(--primary-mid); }
+h3 {
+  color: var(--primary-mid);
+}
 
 img {
   max-width: 100%;
@@ -115,8 +136,8 @@ img {
   display: block;
   margin: 14px auto;
   border: 3px solid #fff;
-  outline: 1px solid var(--border);
-  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.2);
+  outline: 1px solid var(--accent);
+  box-shadow: 0 4px 12px var(--shadow-img);
 }
 
 table {
@@ -127,7 +148,7 @@ table {
 }
 
 th, td {
-  border: 1px solid var(--border);
+  border: 1px solid var(--accent);
   padding: 10px;
   text-align: left;
 }
@@ -142,9 +163,9 @@ input, textarea, button {
   padding: 12px;
   width: 100%;
   max-width: 500px;
-  font-family: var(--font-body);
+  font-family: Georgia, serif;
   background: var(--surface-alt);
-  border: 1px solid var(--border);
+  border: 1px solid var(--accent);
   border-radius: 4px;
 }
 
@@ -157,7 +178,9 @@ button {
   letter-spacing: 1px;
 }
 
-button:hover { background: var(--primary-dark); }
+button:hover {
+  background: var(--primary-dark);
+}
 
 footer {
   text-align: center;
@@ -166,9 +189,49 @@ footer {
   font-style: italic;
 }
 
-/* ============ RESPONSIVE ============ */
-@media (max-width: 600px) {
-  main { margin: 12px; padding: 18px; }
-  h1 { font-size: 28px; }
-  header nav a { padding: 6px 10px; font-size: 14px; }
+pre {
+  white-space: pre-wrap;
+  word-wrap: break-word;
+  overflow-wrap: break-word;
+  max-width: 100%;
+  font-size: 0.85rem;
+  padding: 1rem;
+  box-sizing: border-box;
+  background: var(--surface-alt);
+  border: 1px solid var(--accent);
+  border-radius: 4px;
 }
+
+code {
+  word-break: break-word;
+  font-family: "Courier New", monospace;
+}
+
+/* ============ MOBILE - NO SIDEWAYS SCROLL ============ */
+@media (max-width: 500px) {
+  main {
+    margin: 12px 8px;
+    padding: 16px;
+    outline-offset: 3px;
+  }
+
+  h1 {
+    font-size: 28px;
+  }
+
+  header nav a {
+    padding: 6px 10px;
+    font-size: 14px;
+  }
+
+  table, pre {
+    display: block;
+    width: 100%;
+    overflow-x: auto;
+  }
+
+  th, td {
+    font-size: 14px;
+    padding: 8px;
+  }
+  }
