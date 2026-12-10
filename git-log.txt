@@ -1,0 +1,27 @@
+Git Log - FP_Segarra - main branch
+Author: cyril-segarra
+Date: Dec 10, 2026
+
+1. Update image paths and links in projects.html
+2. Update about.html
+3. Fix missing newline at end of contact.html
+4. Fix missing newline at end of domains.html
+5. Update index.html
+6. Fix missing newline at end of reflections.html
+7. Revise project descriptions and update section titles
+8. Remove phone number from contact.html
+9. Update contact details in contact.html
+10. Update domains.html with new content and cleanup
+11. Add contact details and message form sections
+12. Add content for laboratory exercises and safety checklist
+13. Refactor links and image sources in projects.html
+14. Add files via upload
+15. Refactor project section and update article headings
+16. Update title and improve navigation in reflections.html
+17. Refactor CSS to use design tokens and variables
+18. Add initial CSS styles for the website
+19. Add files via upload
+20. Update README.md
+21. Initial commit
+
+Total: 21 commits - Requirement is 10+, PASSED
