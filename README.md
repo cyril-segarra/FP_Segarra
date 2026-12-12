@@ -11,5 +11,5 @@ Live Site: https://cyril-segarra.github.io/FP_Segarra/
 
 Watch my 8-minute walkthrough of this portfolio — live site tour and code walkthrough
 
-##▶ Watch Demo Video on YouTube:##
+▶ Watch Demo Video on YouTube:
 https://youtu.be/0WCzAkxZ7TM?si=dwc8HdPmBTySkv0q
